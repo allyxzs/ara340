@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: stable
+      - run: dart --version
+      - run: chmod +x bin/ara340
+      - run: dart analyze src tests
+      - run: make test
+      - run: make build
+      - run: ./build/ara340 --version
+      - run: ./bin/ara340 --version
+      - run: ./bin/ara340 demo | head -5
+      - run: dart tools/gerar_svg.dart && git diff --exit-code assets/grafico.svg

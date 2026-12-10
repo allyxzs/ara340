@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#1e3a5f"/>
+  <circle cx="320" cy="150" r="98" fill="none" stroke="#f7f5ef" stroke-width="10"/>
+  <circle cx="320" cy="150" r="62" fill="none" stroke="#ffc857" stroke-width="10"/>
+  <path d="M320 52 L320 110 M320 190 L320 248 M222 150 L280 150 M360 150 L418 150" stroke="#c0392b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="320" cy="150" r="14" fill="#c0392b"/>
+  <text x="320" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#f7f5ef">ARA 340</text>
+  <text x="320" y="334" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#ffc857">Teoria dos Nós — Todo nó tem um invariante.</text>
+</svg>

@@ -1,0 +1,11 @@
+#!/bin/sh
+# ARA 340 — Teoria dos Nós. Lançador: roda a CLI em Dart.
+# Uso: bin/ara340 demo | --version | nos | invariantes <nome> | serve
+set -e
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+DART="${DART:-dart}"
+if ! command -v "$DART" >/dev/null 2>&1; then
+  echo "Erro: Dart não encontrado. Instale o Dart SDK (>= 3.0) ou defina DART." >&2
+  exit 1
+fi
+exec "$DART" "$DIR/src/main.dart" "$@"
